@@ -44,9 +44,9 @@ input always produces the same bytes.
 | this entry (V8) | **~94,000 µs** |
 
 **~16× faster than the baseline** on the practice set (1 warm-up + 9 timed
-runs, trimmed mean dropping the 2 fastest and 2 slowest; repeated runs:
-85,240 / 89,596 / 89,823 / 91,828 / 92,089 / 95,736 / 98,410 / 98,522 /
-98,775 / 100,408 µs).
+runs, trimmed mean dropping the 2 fastest and 2 slowest; 7 independent
+bench invocations: 85,240 / 89,596 / 89,823 / 91,828 / 92,089 / 98,522 /
+101,723 µs, mean 92,689 µs).
 
 - Practice set: **4/4 byte-identical** to the oracle (kit scorer:
   `passed = 1, cases_passed = 4/4`).
